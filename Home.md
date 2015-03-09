@@ -21,7 +21,7 @@ Welcome to the parkmap wiki!
        "per_minute":30,
        "fee":180,
        "max":1200
-    },
+    }
   ]
 }
 ```
