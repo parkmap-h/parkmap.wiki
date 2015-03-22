@@ -12,30 +12,7 @@
 
 料金情報の登録は現在開発者向けにしか提供できていません。
 
-料金情報JSON サンプル
-```
-{
-  "type":"times",
-  "times":[
-    {
-       "type":"basic",
-       "start":{"hour":7,"min":0},
-       "end":{"hour":22,"min":0},
-       "per_minute":30,
-       "fee":180,
-       "max":1200
-    },
-    {
-       "type":"basic",
-       "start":{"hour":22,"min":0},
-       "end":{"hour":7,"min":0},
-       "per_minute":30,
-       "fee":180,
-       "max":1200
-    }
-  ]
-}
-```
+興味がある方はお気軽に連絡ください。
 
 ## リンク
 
